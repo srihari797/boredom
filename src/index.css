@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-arcade-bg: #171329;
+  --color-arcade-surface: #211D38;
+  --color-arcade-surface-light: #2B2648;
+  --color-arcade-purple: #8B5CF6;
+  --color-arcade-pink: #EC4899;
+  --color-arcade-cyan: #22D3EE;
+  --color-arcade-yellow: #FACC15;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #171329;
+    color: #f1f5f9;
+    font-family: "Outfit", ui-sans-serif, system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+/* Custom arcade scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #171329;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #352f56;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8b5cf6;
+}
+
+/* Subtle retro grid pattern */
+.arcade-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(139, 92, 246, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(139, 92, 246, 0.06) 1px, transparent 1px);
+  background-size: 38px 38px;
+}
+
+.glow-purple {
+  box-shadow: 0 0 28px rgba(139, 92, 246, 0.35);
+}
+
+.glow-pink {
+  box-shadow: 0 0 32px rgba(236, 72, 153, 0.4);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 26px rgba(34, 211, 238, 0.32);
+}
